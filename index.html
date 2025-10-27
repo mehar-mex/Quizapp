@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Simple Quiz App</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="quiz-container">
+    <div id="start-screen">
+      <h1>Quiz App</h1>
+      <div class="instructions">
+        <h2>Instructions</h2>
+        <div class="precautions">
+          <p>⚠️ <strong>Important:</strong> Each question has a <strong>60-second time limit</strong></p>
+          <p>The quiz will automatically move to the next question when time runs out</p>
+          <p>You cannot change your answer once selected</p>
+          <p>Try to answer as quickly and accurately as possible</p>
+        </div>
+      </div>
+      <button id="start-btn" class="start-btn">Start Quiz</button>
+    </div>
+    
+    <div id="quiz-screen" style="display: none;">
+      <h1>Quiz App</h1>
+      <div class="timer-container">
+        <div id="timer">60</div>
+        <div class="timer-label">seconds</div>
+      </div>
+      <div id="question-container">
+        <h2 id="question">Question text</h2>
+        <div id="answer-buttons" class="btn-grid"></div>
+      </div>
+      <button id="next-btn" class="next-btn">Next</button>
+      <div id="result" class="result"></div>
+    </div>
+  </div>
+
+  <script src="script.js">
+    
+  </script>
+</body>
+</html>
